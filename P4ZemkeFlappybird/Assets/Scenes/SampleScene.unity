@@ -358,6 +358,7 @@ GameObject:
   - component: {fileID: 1546180607}
   - component: {fileID: 1546180608}
   - component: {fileID: 1546180609}
+  - component: {fileID: 1546180610}
   m_Layer: 0
   m_Name: Bird
   m_TagString: Untagged
@@ -531,6 +532,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fdfc93662b8926b4eaa2484acb78413a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  upForce: 200
+--- !u!95 &1546180610
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1546180604}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 284fc6bed64d46d49a7b488d7d7e1955, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2097505199
 GameObject:
   m_ObjectHideFlags: 0
@@ -558,7 +581,7 @@ Transform:
   m_GameObject: {fileID: 2097505199}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -0.07, y: 2.52, z: 0}
+  m_LocalPosition: {x: -0.01, y: 2.58, z: 0}
   m_LocalScale: {x: 0.9960004, y: 0.9695, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
